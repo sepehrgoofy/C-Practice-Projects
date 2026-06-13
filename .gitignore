@@ -1,0 +1,7 @@
+*.out
+*.exe
+*.o
+.idea/
+cmake-build-debug/
+*/cmake-build-debug/
+*/.idea/
